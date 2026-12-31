@@ -12,6 +12,8 @@
 
 ## Highly scientific stats
 
+<img src="board.svg" width="820" alt="Lenny's GitHub contributions over the last year">
+
 | Metric | Value |
 | :-- | :-- |
 | Total commits | 1,700+ (December 2026) |
