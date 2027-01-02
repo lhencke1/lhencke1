@@ -14,6 +14,8 @@
 
 <img src="board.svg" width="820" alt="Lenny's GitHub contributions over the last year">
 
+<img src="board-2027.svg" width="820" alt="Lenny's GitHub contributions in 2027">
+
 | Metric | Value |
 | :-- | :-- |
 | Total commits | 1,700+ (December 2026) |
